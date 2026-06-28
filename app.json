@@ -4,26 +4,36 @@
     "slug": "MoneyMove",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "scheme": "moneymove",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+
+    "icon": "./assets/moneymove-logo.png",
+
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/moneymove-splash.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
-    "ios": {
-      "supportsTablet": true
-    },
+
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/moneymove-logo.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "permissions": []
     },
+
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {}
+    },
+
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/moneymove-logo.png"
+    },
+
+    "assetBundlePatterns": ["**/*"]
+
   }
 }
